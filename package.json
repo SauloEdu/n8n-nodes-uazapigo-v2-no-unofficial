@@ -1,0 +1,44 @@
+{
+    "name": "n8n-nodes-uazapigo-v2-no-unofficial",
+    "version": "1.0.0",
+    "description": "Nó para n8n que integra com a API uazapiGO para gerenciar instâncias e enviar mensagens via WhatsApp.",
+    "main": "dist/nodes/UazapiGo/UazapiGo.node.js",
+    "scripts": {
+        "build": "tsc && gulp build:icons",
+        "dev": "tsc --watch"
+    },
+    "files": [
+        "dist"
+    ],
+    "n8n": {
+        "n8nNodesApiVersion": 1,
+        "credentials": [
+            "dist/credentials/UazapiGoApi.credentials.js"
+        ],
+        "nodes": [
+            "dist/nodes/UazapiGo/UazapiGo.node.js"
+        ]
+    },
+    "devDependencies": {
+        "@types/node": "^18.19.41",
+        "gulp": "^4.0.2",
+        "n8n-workflow": "*",
+        "typescript": "~4.8.4"
+    },
+    "author": {
+        "name": "Saulo Eduardo",
+        "email": "saulo.eduita@gmail.com"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/SauloEdu/n8n-nodes-uazapigo-v2-no-unofficial.git"
+    },
+    "keywords": [
+        "n8n",
+        "n8n-community-node-package",
+        "whatsapp",
+        "uazapigo",
+        "automação"
+    ]
+}

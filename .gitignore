@@ -1,0 +1,22 @@
+# Dependencies
+# Ignora a pasta que contém todos os pacotes baixados pelo npm
+/node_modules
+
+# Compiled files
+# Ignora a pasta com o código JavaScript compilado a partir do TypeScript
+/dist
+
+# Log files
+# Ignora logs de erro e debug que podem ser gerados
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-specific files
+# Ignora arquivos gerados pelo sistema operacional
+.DS_Store
+Thumbs.db
+
+# Environment variables
+# Ignora arquivos de variáveis de ambiente que podem conter senhas ou chaves
+.env*
